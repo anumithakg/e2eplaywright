@@ -1,0 +1,39 @@
+{
+  "name": "fmp-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "clean": "rm -rf reports test-results",
+    "e2e": "yarn clean && yarn playwright test --config=config/playwright.config.ts",
+    "e2e:functional": "yarn e2e /specs/functional",
+    "e2e:visual": "yarn e2e /specs/visual",
+    "record": "npx playwright codegen",
+    "generate-allure-report": "allure generate reports/allure-results -o reports/allure-report --clean && allure open reports/allure-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Dalet",
+  "dependencies": {
+    "allure-playwright": "2.0.0-beta.26",
+    "bunyan": "1.8.15",
+    "colors": "1.4.2",
+    "commonmark": "0.30.0",
+    "custom-env": "2.0.1",
+    "enquirer": "2.3.6",
+    "flex-basepage": "^1.0.17",
+    "global": "4.4.0",
+    "playwright": "1.30.0",
+    "playwright-chromium": "1.30.0",
+    "playwright-core": "^1.30.0",
+    "typescript": "^5.0.4",
+    "winston": "3.8.2",
+    "yaml": "2.2.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.30.0",
+    "eslint": "8.33.0",
+    "eslint-plugin-import": "2.27.5",
+    "prettier": "2.8.3"
+  }
+}

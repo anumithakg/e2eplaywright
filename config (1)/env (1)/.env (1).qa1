@@ -1,0 +1,13 @@
+
+#<------------Default------------------->
+LOGIN_USER=playwrightsuperuser
+LOGIN_PASSWORD=playwrightsuperuser
+SECONDARY_LOGIN_USER=playwrighttestuser
+SECONDARY_LOGIN_PASSWORD=playwrighttestuser
+ACCOUNT_NAME=playwrightsuperuser
+ACCOUNT_ID=2425
+MASTER_LOGIN_USER=masteruser
+MASTER_LOGIN_PASSWORD=rgb03jng0tbdaix
+MASTER_ACCOUNT_NAME=master
+MASTER_ACCOUNT_ID=4
+#<--------------------------------------->

@@ -1,0 +1,33 @@
+node_modules/
+
+# IDEs and editors
+**/.idea/
+**/.project
+**/.classpath
+**/.c9/
+**/*.launch
+**/.settings/
+**/*.sublime-workspace
+
+# IDE - VSCode
+**/.vscode/*
+**/!.vscode/settings.json
+**/!.vscode/tasks.json
+**/!.vscode/launch.json
+**/!.vscode/extensions.json
+**/.history/*
+
+
+# misc
+**/npm-debug.log
+**/yarn-error.log
+**/package-lock.json
+
+.github/
+config/env/.env.prod
+
+
+#test output
+videos/
+reports/
+**/test-results/

@@ -1,0 +1,5 @@
+#!/usr/bin/env groovy
+
+def service = new com.ooyala.flex.jenkins.build.flexE2E() as Object
+
+service.build organisation: 'ooyala'

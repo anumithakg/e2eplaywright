@@ -1,0 +1,77 @@
+{
+  "env": {
+    "es2020": true,
+    "node": true
+  },
+  "parserOptions": {
+    "ecmaVersion": 2021,
+    "sourceType": "module",
+    "requireConfigFile": false
+  },
+  "extends": [
+    "eslint:recommended"
+  ],
+  "plugins": ["import"],
+  "rules": {
+    "indent": "off",
+    "comma-dangle": [
+      "error",
+      "never"
+    ],
+    "max-len": [
+      "error",
+      {
+        "code": 150,
+        "comments": 40,
+        "ignoreTrailingComments": true,
+        "ignoreComments": true
+      }
+    ],
+    "import/newline-after-import": "off",
+    "import/no-extraneous-dependencies": [
+      2,
+      {
+        "devDependencies": true
+      }
+    ],
+    "no-tabs": "off",
+    "arrow-body-style": "off",
+    "padding-line-between-statements": [
+      "error",
+      {
+        "blankLine": "always",
+        "prev": "*",
+        "next": "return"
+      },
+      {
+        "blankLine": "always",
+        "prev": "expression",
+        "next": "const"
+      },
+      {
+        "blankLine": "always",
+        "prev": "expression",
+        "next": "let"
+      },
+      {
+        "blankLine": "always",
+        "prev": "*",
+        "next": "if"
+      }
+    ],
+    "no-trailing-spaces": "error",
+    "function-paren-newline": "off",
+    "no-use-before-define": "off",
+    "brace-style": [
+      "error",
+      "stroustrup"
+    ],
+    "prefer-destructuring": "off",
+    "space-before-function-paren": "off",
+    "newline-per-chained-call": "off",
+    "no-param-reassign": "off",
+    "no-plusplus": "off",
+    "no-multiple-empty-lines": "off",
+    "padded-blocks": "off"
+  }
+}
